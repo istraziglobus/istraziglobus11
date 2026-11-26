@@ -12,8 +12,6 @@ image_source_url: "https://commons.wikimedia.org/wiki/File:Lake_Baikal_in_winter
 image_license: "CC BY-SA 4.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
 slug: "bajkalsko-jezero-plavo-sibirsko-oko"
-draft: false
-most_read: true
 countries: ["Rusija"]
 categories:
   - Priroda Svijeta
@@ -24,11 +22,13 @@ tags:
   - Planine
   - Fenomeni
   - Ekosistem
+draft: false
+most_read: true
 ---
 
-Bajkalsko jezero sadrži oko petinu svjetskih zaliha slatke površinske vode, više nego sva sjevernoamerička Velika jezera zajedno. Ova činjenica sama po sebi objašnjava razmjeru <span class="highlight-text">**gigantskog vodenog spremnika**</span> koji se smjestio na jugoistoku Sibira u {{< kw text="Rusiji" url="/countries/rusija/" >}}, nedaleko od grada Irkutska.
+Bajkalsko jezero sadrži oko petinu svjetskih zaliha slatke površinske vode, više nego sva sjevernoamerička Velika jezera zajedno. Ova činjenica sama po sebi objašnjava razmjeru gigantskog vodenog spremnika koji se smjestio na jugoistoku Sibira u Rusiji, nedaleko od grada Irkutska.
 
-Domorodci iz plemena Burjata vjekovima su odbijali da ga nazovu jezerom – za njih je to oduvijek bila *Baigal-Dalai*, odnosno „Sveto More“. Usred surovog okruženja gdje zimske temperature redovno padaju ispod minus trideset stepeni, ovaj vodeni džin diktira mikroklimu čitavog regiona, stvarajući nestvarne kontraste između surovih stijena, guste tajge i beskrajne vodene mase koja prkosi zakonima klasične geografije.
+Domorodci iz plemena Burjata vjekovima su odbijali da ga nazovu jezerom – za njih je to oduvijek bila <span class="highlight-text">**Baigal-Dalai**</span>, odnosno „Sveto More“. Usred surovog okruženja gdje zimske temperature redovno padaju ispod minus trideset stepeni, ovaj vodeni džin diktira mikroklimu čitavog regiona, stvarajući nestvarne kontraste između surovih stijena, guste tajge i beskrajne vodene mase koja prkosi zakonima klasične geografije.
 
 ---
 
@@ -102,12 +102,12 @@ Danas je Oljhon pod sve većim pritiskom neregulisanog turizma, što dovodi do e
 
 {{< figcredit 
     src="slike/bajkal/bajkal3.jpg" 
-    alt="valentin hagdaev glavni şaman ostrva olhon na bajkalskom jezeru rusija"
-    author="Arkady Zarubin"
-    source="Wikimedia Commons"
-    source_url="https://commons.wikimedia.org/wiki/File:Khagdaev_02.jpg"
-    license="CC BY-SA 3.0"
-    license_url="https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+    alt="prikaz motiva samanizma i duhovnosti na fotografiji sa pixabay naloga 8moments"
+    author="8moments"
+    source="Pixabay"
+    source_url="https://pixabay.com/photos/shamanism-spirituality-shaman-2100949/"
+    license="Pixabay Content License"
+    license_url="https://pixabay.com/service/license-summary/"
 >}}
 
 ---
