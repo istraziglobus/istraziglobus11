@@ -2,12 +2,33 @@ name: Daily Vercel Build
 
 on:
   schedule:
-    - cron: "1 0 * * *" # svaki dan u 00:01
+    - cron: "1 0 * * *"
   workflow_dispatch:
 
 jobs:
   trigger:
     runs-on: ubuntu-latest
+    permissions: {}
     steps:
       - name: Trigger Vercel Webhook
-        run: curl -X POST "https://api.vercel.com/v1/integrations/deploy/prj_TOpurgblQPzNS6QiKNNdDfLJs3Er/kVShWRlcgR"
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        shell: bash
+        run: |
+          if [[ -z "$VERCEL_DEPLOY_HOOK" ]]; then
+            echo "::error::Repository Secret VERCEL_DEPLOY_HOOK is missing."
+            exit 1
+          fi
+
+          hook_pattern='^https://api\.vercel\.com/v1/integrations/deploy/[A-Za-z0-9_-]+/[A-Za-z0-9_-]+$'
+          if [[ ! "$VERCEL_DEPLOY_HOOK" =~ $hook_pattern ]]; then
+            echo "::error::VERCEL_DEPLOY_HOOK is not a standard Vercel Deploy Hook URL."
+            exit 1
+          fi
+
+          if ! status="$(printf 'url = "%s"\n' "$VERCEL_DEPLOY_HOOK" |
+            curl --disable --config - --proto '=https' --silent --fail --output /dev/null \
+              --write-out '%{http_code}' --max-time 30 --request POST)" || [[ "$status" != 2?? ]]; then
+            echo "::error::Vercel did not accept the deployment request."
+            exit 1
+          fi
